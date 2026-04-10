@@ -109,7 +109,7 @@ src/
 
 ---
 
-## ✅ Assignment Requirements Coverage
+## Assignment Requirements Coverage
 
 ### 1. Product Listing Page (/)
 
@@ -150,7 +150,7 @@ src/
 
 ---
 
-### 🎁 Bonus Features
+### Bonus Features
 
 * Persist filters using localStorage
 * Smooth animations and UI improvements
@@ -158,7 +158,7 @@ src/
 
 ---
 
-## ⚡ Performance Optimizations
+## Performance Optimizations
 
 * Used **React.memo** to prevent unnecessary re-renders
 * Used **useMemo** for optimized filtering logic
@@ -167,7 +167,7 @@ src/
 
 ---
 
-## 🎨 UI/UX Highlights
+## UI/UX Highlights
 
 * Clean and modern card-based layout
 * Smooth hover animations
@@ -177,7 +177,7 @@ src/
 
 ---
 
-## ❗ Error Handling
+##  Error Handling
 
 * API errors handled gracefully
 * User-friendly error messages displayed
@@ -185,7 +185,7 @@ src/
 
 ---
 
-## ⚠️ Assumptions Made
+## Assumptions Made
 
 * Size filter is implemented as UI-only since API does not provide size data
 * Data structure is dependent on DummyJSON API
@@ -194,7 +194,7 @@ src/
 
 ---
 
-## 🎯 Evaluation Considerations
+## Evaluation Considerations
 
 This project was built keeping in mind:
 
@@ -208,13 +208,7 @@ This project was built keeping in mind:
 
 ---
 
-## 🌐 Live Demo
-
-Not deployed yet / Can be deployed if required
-
----
-
-## 🔮 Future Improvements
+## Future Improvements
 
 * Add Cart functionality
 * Wishlist feature
@@ -224,15 +218,15 @@ Not deployed yet / Can be deployed if required
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Sehdev Thapar**
-Senior Backend Developer (Laravel / PHP)
+Senior Backend Developer (Symfony)
 Exploring Modern Frontend Development 🚀
 
 ---
 
-## 📌 Submission Notes
+## Submission Notes
 
 This project was built as part of a ReactJS technical assessment.
 All required features have been implemented along with additional UI and performance enhancements.
