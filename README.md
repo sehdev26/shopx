@@ -68,7 +68,7 @@ The application is built with a focus on performance, clean code structure, and 
 ### 1️⃣ Clone the repository
 
 ```bash id="clonecmd"
-git clone https://github.com/your-username/shopx.git
+git clone https://github.com/sehdev26/shopx.git
 cd shopx
 ```
 
